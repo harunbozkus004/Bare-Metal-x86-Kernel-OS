@@ -1,0 +1,12 @@
+
+  Welcome to x86 OS
+  -----------------
+  A preemptive, multithreaded 32-bit kernel with two-level paging, an ext2
+  file system and user processes running in ring 3.
+
+  Try:  help                      ls -l /bin              ps
+        sysinfo                   cat /home/README.txt    sh /home/demo.sh
+        prodcons 3 2 2000         philosophers            race
+        spin A & spin B           memtest 32              segv null
+        echo hi > f; cat f | wc   top                     poweroff
+
